@@ -1,0 +1,13 @@
+# .NET
+bin/
+obj/
+*.user
+
+# Rider / VS
+.vs/
+.vscode/
+.idea/
+*.suo
+
+# OS
+.DS_Store
